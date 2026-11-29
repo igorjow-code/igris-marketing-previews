@@ -140,7 +140,7 @@
         if (!k) return;
         var w = Math.min(1, Math.max(0, (t - (k - 1) - 0.3) / 0.55));   // cada foto descansa; a troca ocupa 55% do trecho
         f.style.setProperty('--w', w.toFixed(4));
-        f.style.setProperty('--risco', w > 0 && w < 1 ? 1 : 0);
+        f.style.setProperty('--risco-op', w > 0 && w < 1 ? 1 : 0);
         if (w > 0.5) n = k;
       });
       if (n !== at) {
