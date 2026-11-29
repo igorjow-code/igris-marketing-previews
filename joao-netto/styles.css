@@ -173,7 +173,7 @@ p { margin: 0; text-wrap: pretty; }
 }
 .ficha-topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1.5px solid var(--verde); padding-bottom: 12px; min-height: 47px; }
 .ficha-marca { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; line-height: 1; }
-.ficha-marca img { width: 46px; height: auto; flex: none; }
+.ficha-marca svg { width: 46px; height: auto; flex: none; }
 .ficha-marca em { font-style: normal; font-weight: 600; font-size: 8px; letter-spacing: .36em; color: var(--verde); display: block; margin-top: 6px; }
 .ficha-cref { font-size: 10px; font-weight: 600; letter-spacing: .16em; color: var(--verde); white-space: nowrap; }
 .ficha-assina > span, .fl-rot {
@@ -269,7 +269,7 @@ p { margin: 0; text-wrap: pretty; }
   .fl-rot, .ficha-assina > span { width: 80px; font-size: 10.5px; letter-spacing: .04em; }
   .fl { gap: 20px; padding-right: 28px; }
   .fl-val { font-size: 16px; }
-  .ficha-marca img { width: 42px; }
+  .ficha-marca svg { width: 42px; }
 }
 
 /* ---------- fotos e vídeos em cor (decisão de Igor, 29/11/2026; o manual usa P&B) ---------- */
@@ -582,7 +582,7 @@ p { margin: 0; text-wrap: pretty; }
   .ficha::before { left: 148px; top: 84px; }
   .ficha-topo { padding-bottom: 16px; min-height: 56px; }
   .ficha-marca { font-size: 13px; gap: 14px; }
-  .ficha-marca img { width: 58px; }
+  .ficha-marca svg { width: 58px; }
   .ficha-marca em { font-size: 9px; }
   .ficha-cref { font-size: 11px; }
   .ficha-assina > span, .fl-rot { width: 104px; font-size: 11.5px; letter-spacing: .1em; }
@@ -665,3 +665,14 @@ p { margin: 0; text-wrap: pretty; }
 .caso-fotos { gap: 4px; }
 /* bastidor no computador: fotos em desnível, como a colagem do "Quem é" */
 @media (min-width: 900px) { .cel:nth-child(2) { margin-top: 56px; } }
+
+/* ---------- logo em vetor (traçado de 29/11/2026): <svg><use> no lugar das imagens ---------- */
+.jn-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.marca-logo, .assina-simbolo, .assina-jn, .ficha-marca svg { height: auto; overflow: visible; }
+.marca-logo, .assina-simbolo, .ficha-marca svg { aspect-ratio: 405 / 225; }
+.assina-jn { aspect-ratio: 186 / 55; }
+.assina svg { color: var(--branco); }
+/* sem o teto da imagem, a assinatura fecha a página maior */
+.rodape-assina { --s: min(216px, 60vw); }
+@media (min-width: 640px) { .rodape-assina { --s: 240px; } }
+@media (min-width: 900px) { .rodape-assina { --s: 300px; } }
