@@ -135,7 +135,6 @@ p { margin: 0; text-wrap: pretty; }
 }
 .capa-foto {
   position: relative; width: 100%; height: auto; margin: 0;
-  filter: grayscale(1) contrast(1.14) brightness(1.03);
   -webkit-mask-image: linear-gradient(#000 76%, transparent 98%); mask-image: linear-gradient(#000 76%, transparent 98%);
 }
 .hero-base { position: relative; z-index: 3; margin-top: 30px; padding: 0 var(--gut); }
@@ -273,9 +272,9 @@ p { margin: 0; text-wrap: pretty; }
   .ficha-marca img { width: 42px; }
 }
 
-/* ---------- fotos e vídeos em P&B, como as páginas do manual (p. 3, 14, 15) ---------- */
+/* ---------- fotos e vídeos em cor (decisão de Igor, 29/11/2026; o manual usa P&B) ---------- */
 .lado-midia video, .lado-midia img, .caso-ft img, .esp-f img, .qf img, .cel video, .pal-midia video, .dupla-midia video {
-  filter: grayscale(1) contrast(1.1);
+  filter: none;
 }
 
 /* ---------- 2. dois lados: cartão preto + cartão verde (p. 20), unidos por "+" (p. 6) ---------- */
