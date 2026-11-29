@@ -120,8 +120,8 @@ p { margin: 0; text-wrap: pretty; }
 .capa { position: relative; margin: 26px auto 0; width: 100%; max-width: 640px; }
 .capa-titulo { position: relative; z-index: 1; text-transform: uppercase; line-height: .82; font-weight: 600; }
 .capa-titulo .l1 {
-  display: block; font-weight: 600; font-size: clamp(13px, 3.7vw, 22px); letter-spacing: .5em;
-  color: var(--branco); margin-bottom: .95em; padding-left: .5em; line-height: 1;
+  display: block; font-weight: 600; font-size: clamp(12px, 3.7vw, 22px); letter-spacing: .42em; white-space: nowrap;
+  color: var(--branco); margin-bottom: .95em; padding-left: .42em; line-height: 1;
 }
 .capa-titulo .l2 {
   display: flex; justify-content: center; font-weight: 600;
@@ -287,10 +287,9 @@ p { margin: 0; text-wrap: pretty; }
 .lado-midia { position: relative; aspect-ratio: 1 / 1.02; overflow: hidden; }
 .lado-midia video, .lado-midia img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .lado-txt { padding: 26px 24px 34px; flex: 1; display: flex; flex-direction: column; }
-.lado-tag { font-weight: 600; line-height: 1.06; letter-spacing: -.03em; font-size: clamp(26px, 8.3vw, 40px); white-space: nowrap; }
-.lado-tag > span { display: block; }
-.lado-b .lado-tag .tag2 { color: var(--salvia); }
-.lado h3 { font-weight: 600; font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--salvia); margin: 20px 0 8px; }
+/* 29/11/2026: hashtags viram rótulo pequeno; "Pra elas" / "Pra eles" passam a ser o destaque */
+.lado-tag { font-weight: 600; font-size: 11.5px; line-height: 1.4; letter-spacing: .2em; text-transform: uppercase; color: var(--salvia); }
+.lado h3 { font-weight: 600; line-height: 1.06; letter-spacing: -.03em; font-size: clamp(26px, 8.3vw, 40px); margin: 8px 0 12px; }
 .lado p:last-child { font-size: 16px; max-width: 40ch; color: var(--cinza); }
 .lados-x {
   position: relative; z-index: 2; justify-self: center; width: 46px; height: 46px; margin: -23px 0;
@@ -314,6 +313,8 @@ p { margin: 0; text-wrap: pretty; }
 .caso figcaption b { display: flex; align-items: baseline; gap: 12px; min-height: 38px; font-weight: 600; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; }
 .caso figcaption em { font-style: normal; font-weight: 600; font-size: 30px; line-height: 1; letter-spacing: -.02em; color: var(--verde); text-transform: none; }
 .caso figcaption span { display: block; margin-top: 4px; color: var(--fg2); font-size: 16px; text-wrap: pretty; }
+.result-intro { margin: 14px auto 0; max-width: 44ch; text-align: center; color: var(--fg2); font-size: 16px; text-wrap: balance; }
+.indiv { font-style: normal; font-weight: 600; font-size: 10px; letter-spacing: .16em; color: var(--fg2); padding: 5px 7px; box-shadow: inset 0 0 0 1px var(--fio); white-space: nowrap; }
 .result-nota { margin: 36px auto 0; padding-top: 18px; border-top: 1px solid var(--fio); text-align: center; font-size: 13.5px; color: var(--fg2); max-width: 46ch; }
 .js .caso[data-r] .caso-dep img { clip-path: inset(0 0 0 100%); transition: clip-path 1.1s var(--sai) .45s; }
 .js .caso[data-r].in .caso-dep img { clip-path: inset(0 0 0 0); }
@@ -363,7 +364,7 @@ p { margin: 0; text-wrap: pretty; }
 @media (min-width: 900px) {
   .espelho.on .esp-palco { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto auto 1fr; column-gap: 96px; padding-left: var(--gut); padding-right: var(--gut); }
   .espelho.on .esp-texto { grid-column: 1; grid-row: 2; text-align: left; }
-  .espelho.on .esp-texto h2 { font-size: clamp(44px, 4.6vw, 66px); }
+  .espelho.on .esp-texto h2 { font-size: clamp(36px, 3.8vw, 56px); } /* 29/11/2026: título novo é mais largo */
   .espelho.on .esp-lead { display: block; margin: 18px 0 0; font-size: 18px; }
   .espelho.on .esp-quadro { grid-column: 2; grid-row: 1 / -1; align-self: center; margin: -30px 0 0; width: min(480px, (100svh - var(--topo-h) - 150px) * .8); }
   .espelho.on .mao { font-size: 32px; top: calc(100% + 16px); }
@@ -470,9 +471,9 @@ p { margin: 0; text-wrap: pretty; }
 /* ---------- 8. final ---------- */
 .final { position: relative; text-align: center; padding: 80px var(--gut); }
 .final::before { content: ''; position: absolute; left: 5px; top: 16px; bottom: 16px; width: 3px; background: var(--verde); }
-.final-tit { font-weight: 600; text-transform: uppercase; line-height: .98; letter-spacing: -.035em; font-size: clamp(40px, 14.4vw, 200px); }
-.final-tit span { display: block; }
-.final-tit span:first-child { color: var(--salvia); }
+.final-tit { font-weight: 600; text-transform: uppercase; line-height: 1.08; letter-spacing: -.025em; font-size: clamp(19px, 6.3vw, 92px); }
+.final-tit span { display: block; white-space: nowrap; }
+.final-tit span:last-child { color: var(--salvia); }
 .final p { margin: 26px auto 32px; color: var(--cinza); font-size: clamp(16.5px, 1.5vw, 20px); }
 .btn-grande { min-height: 64px; font-size: 14.5px; padding: 0 36px; }
 
@@ -508,7 +509,7 @@ p { margin: 0; text-wrap: pretty; }
   .lados-par { grid-template-columns: 1fr 1fr; }
   .lados-x { position: absolute; left: 50%; top: 50%; margin: 0; transform: translate(-50%, -50%); width: 52px; height: 52px; }
   .lado-txt { padding: 28px 30px 38px; }
-  .lado-tag { font-size: clamp(22px, 3.3vw, 40px); min-height: 2.12em; display: flex; flex-direction: column; justify-content: flex-end; }
+  .lado h3 { font-size: clamp(22px, 3.3vw, 40px); }
   .result-par { grid-template-columns: 1fr 1fr; gap: 32px; }
   .assina { --s: 150px; }
 }
