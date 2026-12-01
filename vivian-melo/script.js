@@ -177,6 +177,26 @@
     doc.querySelectorAll('main .btn').forEach(function (b) { bio.observe(b); });
   }
 
+  /* ---- menu: fixo; some ao descer, volta ao subir; sai de cena no palco do leque (celular) ---- */
+  var menu = doc.querySelector('.menu');
+  if (menu) {
+    var mY = window.scrollY, mFora = false, mTick = false;
+    var mAt = function () {
+      mTick = false;
+      var y = window.scrollY;
+      if (y < 80) { mFora = false; mY = y; }
+      else if (y > mY + 6) { mFora = true; mY = y; }
+      else if (y < mY - 6) { mFora = false; mY = y; }
+      var r = leque.getBoundingClientRect();
+      var noPalco = ligado && window.innerWidth < 900 && r.top <= 60 && r.bottom >= window.innerHeight - 60;
+      menu.classList.toggle('rolou', y > 24);
+      menu.classList.toggle('fora', mFora || noPalco);
+    };
+    window.addEventListener('scroll', function () { if (!mTick) { mTick = true; requestAnimationFrame(mAt); } }, { passive: true });
+    window.addEventListener('resize', mAt);
+    mAt();
+  }
+
   /* ---- setas do trilho (desktop) ---- */
   var trilho = doc.querySelector('.trilho');
   doc.querySelectorAll('.trilho-nav button').forEach(function (b) {
