@@ -300,6 +300,16 @@ h1 em{font-weight:300;color:var(--vinho)}
 .dossie li{counter-increment:d;display:grid;grid-template-columns:34px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--linha);font-size:17px;line-height:1.45}
 .dossie li::before{content:"";width:12px;height:12px;margin-top:6px;border-radius:50%;background:var(--vinho);box-shadow:16px 0 0 -2px var(--c3)}
 @media (min-width:900px){.inv-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.inv-dossie{padding-top:8px}}
+.convite{position:relative;display:grid;gap:26px;margin-top:clamp(56px,8vw,104px);padding:clamp(28px,4vw,48px);background:var(--papel);border:1px solid var(--linha);border-radius:4px;overflow:hidden}
+.convite::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--c1) 0 14.3%,var(--c2) 0 28.6%,var(--c3) 0 42.9%,var(--c4) 0 57.2%,var(--c5) 0 71.5%,var(--c6) 0 85.8%,var(--c7) 0)}
+.convite .eyebrow{margin-bottom:14px}
+.convite h3{font-size:clamp(27px,3.4vw,38px);font-weight:300;letter-spacing:-.01em;margin-bottom:14px}
+.convite-texto > p:last-child{color:var(--tinta2);max-width:56ch}
+.convite-nota{margin-top:12px;font-size:14px;color:var(--tinta2)}
+@media (min-width:900px){.convite{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(40px,5vw,80px)}}
+.final-alt{margin-top:8px}
+.final-alt a{display:inline-flex;align-items:center;min-height:48px;font-size:16px;color:#E9DCCF;text-underline-offset:5px}
+.final-alt a:hover{color:var(--creme)}
 
 /* ---------- Bastidor ---------- */
 .bastidor{padding-block:var(--sec) calc(var(--sec) * .8);background:var(--papel);border-top:1px solid var(--linha)}
