@@ -234,7 +234,7 @@
       enviando = false;
       btnEnviar.disabled = false; btnEnviar.textContent = 'Tentar de novo';
       erroEnvio.hidden = false;
-      erroEnvio.innerHTML = 'Não consegui enviar agora. Suas respostas continuam salvas neste aparelho: confira a internet e toque em “Tentar de novo”. Se continuar, avise a Vivian pelo <a href="https://wa.me/5575991828488" target="_blank" rel="noopener">WhatsApp</a>.';
+      erroEnvio.innerHTML = 'Não consegui enviar agora. Suas respostas continuam salvas neste aparelho: confira a internet e toque em “Tentar de novo”. Se continuar, me avise pelo <a href="https://wa.me/5575991828488" target="_blank" rel="noopener">WhatsApp</a>.';
     });
   });
 
