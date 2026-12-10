@@ -223,6 +223,32 @@
       var passo = peca ? peca.getBoundingClientRect().width + 14 : t.clientWidth * 0.6;
       var fim = t.scrollLeft + t.clientWidth >= t.scrollWidth - 8;
       t.scrollTo({ left: fim ? 0 : t.scrollLeft + passo, behavior: 'smooth' });
-    }, 3200);
+    }, 5000);
   });
+
+  /* ---- página do dossiê ampliada ao toque ---- */
+  var lupa = doc.getElementById('lupa');
+  if (lupa && typeof lupa.showModal === 'function') {
+    var lupaImg = lupa.querySelector('img');
+    var lupaRolo = lupa.querySelector('.lupa-rolo');
+    doc.querySelectorAll('.peca--pag img').forEach(function (im) {
+      im.setAttribute('role', 'button');
+      im.setAttribute('aria-label', 'Ampliar. ' + im.alt);
+      im.tabIndex = 0;
+      function abrir() {
+        lupaImg.src = im.getAttribute('src').replace('-800.webp', '-1440.webp');
+        lupaImg.alt = im.alt;
+        lupa.showModal();
+        lupaRolo.scrollLeft = 0;
+      }
+      im.addEventListener('click', abrir);
+      im.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(); }
+      });
+    });
+    lupa.addEventListener('click', function (e) { if (e.target !== lupaImg) lupa.close(); });
+  } else {
+    var dica = doc.querySelector('.dossie-dica');
+    if (dica) dica.hidden = true;
+  }
 })();
