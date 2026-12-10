@@ -1,14 +1,21 @@
 # Vivian Melo | Consultora de Imagem & Estilo
 
-> Consultoria de imagem e estilo para mulheres. Presencial em Feira de Santana (BA) e online para qualquer lugar do mundo. Agendamento pelo WhatsApp (75) 99182-8488.
+> Consultoria de imagem e estilo para mulheres. Presencial em Feira de Santana (BA) e online para todo o Brasil e brasileiros no exterior. Agendamento pelo WhatsApp (75) 99182-8488.
 
 ## O que é
 - Consultoria de Imagem e Estilo completa, em 7 etapas: análise de estilo; coloração pessoal e visagismo; closet cleaning; personal shopper; montagem de looks; direcionamento de imagem; dossiê de estilo personalizado em PDF. Investimento: R$ 2.500 (condições de pagamento pelo WhatsApp).
-- Coloração pessoal com bônus visagismo: investimento de R$ 480 (presencial, em Feira de Santana).
-- Serviços avulsos a R$ 100 por hora (em geral de 2 a 3 horas): análise de biotipo, análise de estilo, closet cleaning, personal shopper.
-- Mala inteligente (planejamento de looks para viagem): investimento de R$ 680.
-- Personal Stylist (produção de look para a ocasião: evento, palestra, casamento, viagem, ensaio fotográfico ou imagem profissional): a partir de R$ 250.
+- Coloração pessoal: investimento de R$ 480 (presencial, em Feira de Santana).
+- Diagnóstico de Estilo + Direcionamento: Sabe quando você se olha no espelho e sente que aquela imagem ainda não conta quem você é? Eu te escuto e te ajudo a enxergar o que valoriza você, do seu jeito. Seguindo para um combo ou a consultoria completa, esse valor entra no investimento. Investimento R$ 380.
+- Análise de biotipo: Entenda as proporções do seu corpo e quais modelagens, tecidos e caimentos valorizam a sua silhueta. Investimento R$ 280.
+- Closet cleaning: Sessão de até 4 horas para avaliar seu guarda-roupa peça por peça: o que fica, o que sai, o que precisa de ajuste e o que falta para seus looks funcionarem. Investimento a partir de R$ 480.
+- Personal shopper: Planejamento prévio e acompanhamento de compras de até 3 horas, para comprar com estratégia peças que combinam entre si e com o que você já tem. Peças e deslocamento à parte. Investimento a partir de R$ 450.
+- Montagem de looks: Sessão de até 3 horas montando combinações com as peças do seu guarda-roupa, com até 15 looks fotografados para você consultar depois. Investimento a partir de R$ 420.
+- Mala inteligente (looks para viagem, com PDF final dos looks): até 4 dias R$ 380; de 5 a 7 dias R$ 480; de 8 a 15 dias R$ 680.
+- Personal Stylist (produção de look para a ocasião: evento, palestra, casamento, viagem, ensaio fotográfico ou imagem profissional; inclui briefing, estudo da ocasião, até duas propostas e um ajuste): a partir de R$ 300 por ocasião.
+- Combos: Closet cleaning + montagem de looks R$ 800; Personal shopper + montagem de looks R$ 780; Coloração pessoal + montagem de looks R$ 780; Coloração + análise de biotipo + montagem de looks R$ 980; Coloração + closet cleaning + montagem de looks R$ 1.180; Coloração + personal shopper + montagem de looks R$ 1.150; Closet cleaning + personal shopper + montagem de looks R$ 1.150; Coloração + closet cleaning + personal shopper + montagem de looks R$ 1.520; Coloração + mala inteligente (até 7 dias) R$ 820; Coloração + mala inteligente (8 a 15 dias) R$ 990.
+- Hora adicional, quando necessária e combinada antes: R$ 100. Compra de peças e deslocamento são calculados à parte.
 - Questionário de estilo, o primeiro passo antes da consultoria, pode ser respondido online: https://igorjow-code.github.io/igris-marketing-previews/vivian-melo/questionario-estilo/
+- Questionário de cores, respondido antes da coloração pessoal: https://igorjow-code.github.io/igris-marketing-previews/vivian-melo/questionario-cores/
 
 ## Para quem
 Mulheres que querem uma imagem coerente com quem são: guarda-roupa cheio e a sensação de não ter o que vestir, compras por impulso, dificuldade em identificar o próprio estilo.
@@ -24,4 +31,4 @@ Vivian Melo, consultora de imagem e estilo, há quase 13 anos na moda vestindo m
 - Instagram: https://www.instagram.com/viviangmelo/
 - E-mail: vivianmelo.consultoria@gmail.com
 
-Atualizado em 2026-12-09.
+Atualizado em 2026-12-10.

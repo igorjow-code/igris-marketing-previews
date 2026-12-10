@@ -198,10 +198,31 @@
   }
 
   /* ---- setas do trilho (desktop) ---- */
-  var trilho = doc.querySelector('.trilho');
-  doc.querySelectorAll('.trilho-nav button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      trilho.scrollBy({ left: Number(b.dataset.dir) * trilho.clientWidth * 0.6, behavior: reduz.matches ? 'auto' : 'smooth' });
+  doc.querySelectorAll('.trilho-nav').forEach(function (nav) {
+    var trilho = nav.previousElementSibling;
+    if (!trilho || !trilho.classList.contains('trilho')) return;
+    nav.querySelectorAll('button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        trilho.dataset.parado = '1';
+        trilho.scrollBy({ left: Number(b.dataset.dir) * trilho.clientWidth * 0.6, behavior: reduz.matches ? 'auto' : 'smooth' });
+      });
     });
+  });
+
+  /* ---- trilho que passa sozinho (páginas do dossiê): para ao primeiro toque ---- */
+  doc.querySelectorAll('.trilho[data-auto]').forEach(function (t) {
+    if (reduz.matches || !('IntersectionObserver' in window)) return;
+    var visivel = false;
+    ['pointerdown', 'wheel', 'keydown', 'touchstart'].forEach(function (ev) {
+      t.addEventListener(ev, function () { t.dataset.parado = '1'; }, { passive: true });
+    });
+    new IntersectionObserver(function (es) { visivel = es[0].isIntersecting; }, { threshold: 0.5 }).observe(t);
+    setInterval(function () {
+      if (!visivel || t.dataset.parado || doc.hidden) return;
+      var peca = t.querySelector('.peca');
+      var passo = peca ? peca.getBoundingClientRect().width + 14 : t.clientWidth * 0.6;
+      var fim = t.scrollLeft + t.clientWidth >= t.scrollWidth - 8;
+      t.scrollTo({ left: fim ? 0 : t.scrollLeft + passo, behavior: 'smooth' });
+    }, 3200);
   });
 })();
