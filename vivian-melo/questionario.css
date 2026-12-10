@@ -121,3 +121,6 @@ html:not(.js) .passo + .passo{border-top:1px solid var(--linha)}
 .fim-volta{display:inline-flex;align-items:center;min-height:48px;font:500 15px/1 var(--f-b);color:#E9DCCF;text-underline-offset:4px}
 .fim-volta:hover{color:var(--creme)}
 .fim .fim-ass{margin:30px 0 36px;font:200 20px/1 var(--f-d);letter-spacing:.32em;text-transform:uppercase;color:var(--creme)}
+
+/* 10/12/2026: marca de pergunta obrigatória (espelha o asterisco do Google Forms) */
+.q-obrig{color:var(--vinho);text-decoration:none;font-weight:600;cursor:help}

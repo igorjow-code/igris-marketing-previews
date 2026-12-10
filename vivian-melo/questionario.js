@@ -104,6 +104,13 @@
       marcar(el, msg);
       if (msg && !primeiro) primeiro = el;
     });
+    /* pergunta de marcar que o Google Forms exige */
+    escopo.querySelectorAll('fieldset[data-obrig]').forEach(function (fs) {
+      var ops = fs.querySelectorAll('input[type=radio], input[type=checkbox]');
+      var ok = [].some.call(ops, function (o) { return o.checked; });
+      marcar(ops[0], ok ? '' : 'Escolha uma opção para continuar.');
+      if (!ok && !primeiro) primeiro = ops[0];
+    });
     return primeiro;
   }
 
@@ -163,6 +170,7 @@
   form.addEventListener('change', function (ev) {
     var el = ev.target;
     if (el.type === 'radio' || el.type === 'checkbox') {
+      if (el.checked && el.closest('.q.erro')) marcar(el.closest('.q').querySelector('input'), '');
       sincronizarOutros();
       if (el.dataset.outro !== undefined && el.checked) outroDe(el).focus();
       if (atual === TOTAL) contarBrancos();
